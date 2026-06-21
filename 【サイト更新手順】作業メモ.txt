@@ -1,0 +1,12 @@
+【サイト更新手順】
+
+1. index.html を編集して保存
+
+2. PowerShellで以下を実行：
+   cd ~/my-website
+   git add index.html
+   git commit -m "変更内容のメモ（例：スキルセクションを追加）"
+   git push
+
+3. 数分後に反映される
+   https://fujikanri.github.io/my-website/
